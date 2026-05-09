@@ -1,0 +1,6 @@
+{
+  "name": "Invoicify - Free Open Source Invoice Generator",
+  "description": "A modular, client-side invoice and quotation generator featuring real-time preview, multiple themes, and PDF export using html2pdf.js.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
